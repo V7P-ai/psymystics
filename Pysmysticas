@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PSYMYSTICAS | Your Digital Needs, Simplified</title>
+
+<meta name="description" content="PSYMYSTICAS - Professional digital services, document assistance, resume creation, scholarship forms, presentations and more.">
+<meta name="theme-color" content="#111018">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #111018;
+    --black-soft: #1b1923;
+    --white: #ffffff;
+    --lavender: #b69aff;
+    --lavender-dark: #8866d6;
+    --lavender-light: #f1ebff;
+    --silver: #e8e8ed;
+    --silver-dark: #c9c8d2;
+    --text-dark: #252331;
+    --text-light: #f7f5fc;
+    --muted: #777482;
+    --border: rgba(137, 105, 210, 0.22);
+    --shadow: 0 15px 45px rgba(24, 17, 42, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--white);
+    color: var(--text-dark);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+button, a {
+    font-family: inherit;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(17, 16, 24, 0.94);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(182, 154, 255, 0.2);
+}
+
+.nav-inner {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #d4c2ff, #9270df);
+    color: var(--black);
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.brand-name {
+    color: var(--white);
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+}
+
+.brand-name span {
+    color: var(--lavender);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    color: #e5e2ed;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color .25s;
+}
+
+.nav-links a:hover {
+    color: var(--lavender);
+}
+
+.nav-cta {
+    background: var(--lavender);
+    color: var(--black) !important;
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-weight: 700 !important;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 10px;
+    padding: 8px 12px;
+    font-size: 22px;
+}
+
+/* HERO */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(153, 119, 225, .19), transparent 36%),
+        radial-gradient(circle at 85% 80%, rgba(182, 154, 255, .13), transparent 35%),
+        var(--black);
+    color: var(--white);
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding: 95px 20px 85px;
+}
+
+.hero-content {
+    width: min(850px, 100%);
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 8px 18px;
+    border: 1px solid rgba(182,154,255,.45);
+    border-radius: 40px;
+    color: var(--lavender);
+    background: rgba(182,154,255,.09);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(48px, 8vw, 88px);
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.hero h1 span {
+    color: var(--lavender);
+}
+
+.hero-subtitle {
+    color: #c9c5d2;
+    font-size: clamp(14px, 2vw, 18px);
+    margin: 18px auto 25px;
+    max-width: 620px;
+}
+
+.hero-photo {
+    width: min(390px, 90%);
+    height: 235px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 25px;
+    margin: 28px auto;
+    border: 2px solid rgba(182,154,255,.65);
+    box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+.quote-box {
+    max-width: 690px;
+    min-height: 85px;
+    margin: 25px auto;
+    padding: 18px 25px;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(182,154,255,.28);
+    border-radius: 18px;
+    display: grid;
+    place-items: center;
+}
+
+.hero-quote {
+    color: #f2edff;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(19px, 3vw, 25px);
+    font-weight: 600;
+    transition: opacity .35s;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid transparent;
+    border-radius: 40px;
+    padding: 13px 24px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform .25s, box-shadow .25s, background .25s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 25px rgba(137,105,210,.2);
+}
+
+.btn-primary {
+    background: var(--lavender);
+    color: var(--black);
+}
+
+.btn-outline {
+    border-color: var(--lavender);
+    color: var(--lavender);
+    background: transparent;
+}
+
+.btn-dark {
+    background: var(--black);
+    color: white;
+}
+
+.btn-light {
+    background: white;
+    color: var(--black);
+    border-color: var(--silver-dark);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 48px;
+}
+
+.trust-item {
+    color: #c7c3d0;
+    font-size: 12px;
+}
+
+.trust-item strong {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 27px;
+    color: var(--lavender);
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 95px 0;
+}
+
+.section-white {
+    background: var(--white);
+    color: var(--text-dark);
+}
+
+.section-silver {
+    background: var(--silver);
+    color: var(--text-dark);
+}
+
+.section-black {
+    background: var(--black);
+    color: var(--white);
+}
+
+.section-lavender {
+    background: var(--lavender-light);
+    color: var(--text-dark);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.eyebrow {
+    color: var(--lavender-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-black .eyebrow {
+    color: var(--lavender);
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(36px, 5vw, 53px);
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.section-heading h2 span {
+    color: var(--lavender-dark);
+}
+
+.section-black .section-heading h2 span {
+    color: var(--lavender);
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 14px auto 0;
+    font-size: 14px;
+}
+
+.section-black .section-description {
+    color: #c5c1cf;
+}
+
+/* SERVICES */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 8px 30px rgba(20,15,35,.045);
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--lavender-dark);
+    box-shadow: var(--shadow);
+}
+
+.service-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: var(--lavender-light);
+    color: var(--lavender-dark);
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    color: var(--text-dark);
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 13px;
+    min-height: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card .btn {
+    width: 100%;
+    font-size: 12px;
+}
+
+/* THREE WISE INSPIRATIONS */
+
+.wisdom-layout {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.wisdom-photo {
+    width: 100%;
+    border-radius: 25px;
+    border: 3px solid rgba(182,154,255,.5);
+    box-shadow: 0 18px 45px rgba(0,0,0,.3);
+}
+
+.wisdom-options {
+    display: grid;
+    gap: 14px;
+}
+
+.wisdom-button {
+    text-align: left;
+    width: 100%;
+    padding: 19px 20px;
+    border: 1px solid rgba(182,154,255,.25);
+    border-radius: 16px;
+    background: #201e29;
+    color: white;
+    transition: .25s;
+}
+
+.wisdom-button:hover,
+.wisdom-button.active {
+    background: rgba(182,154,255,.14);
+    border-color: var(--lavender);
+    transform: translateX(5px);
+}
+
+.wisdom-button strong {
+    display: block;
+    color: var(--lavender);
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.wisdom-button span {
+    color: #d0cbd8;
+    font-size: 12px;
+}
+
+.wisdom-quote {
+    min-height: 90px;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(182,154,255,.1);
+    border-left: 3px solid var(--lavender);
+    color: #eee9fa;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 21px;
+}
+
+/* ORDER SECTION */
+
+.order-panel {
+    max-width: 850px;
+    margin: auto;
+    padding: 48px 30px;
+    text-align: center;
+    border-radius: 28px;
+    background: linear-gradient(135deg, #252130, #17151e);
+    border: 1px solid rgba(182,154,255,.35);
+    box-shadow: 0 20px 50px rgba(0,0,0,.13);
+}
+
+.order-panel h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.order-panel p {
+    color: #ccc6d7;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* PAYMENT */
+
+.payment-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.payment-card h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 7px;
+}
+
+.payment-card .payment-subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.qr-frame {
+    display: inline-block;
+    background: #080808;
+    padding: 12px;
+    border-radius: 18px;
+    margin: 5px auto 20px;
+}
+
+.qr-frame img {
+    width: 240px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.payment-name {
+    font-weight: 700;
+    margin: 12px 0 4px;
+}
+
+.upi-id {
+    display: inline-block;
+    background: var(--lavender-light);
+    color: #563b91;
+    padding: 11px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    margin: 13px 0;
+    overflow-wrap: anywhere;
+}
+
+.payment-instructions {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 14px 0 20px;
+}
+
+.payment-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.contact-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px 18px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: .25s;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--lavender-dark);
+    box-shadow: var(--shadow);
+}
+
+.contact-icon {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.contact-card strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.contact-card span {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b0a10;
+    color: #c8c4d0;
+    padding: 45px 20px 25px;
+    text-align: center;
+    border-top: 1px solid rgba(182,154,255,.25);
+}
+
+.footer-brand {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.footer-brand span {
+    color: var(--lavender);
+}
+
+footer p {
+    font-size: 12px;
+    color: #aaa5b5;
+    margin: 7px 0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: var(--lavender);
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* THANK YOU MESSAGE */
+
+.toast {
+    position: fixed;
+    z-index: 3000;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%, 30px);
+    width: min(420px, calc(100% - 30px));
+    padding: 20px;
+    border-radius: 18px;
+    background: #211e2b;
+    border: 1px solid var(--lavender);
+    color: white;
+    box-shadow: 0 15px 45px rgba(0,0,0,.35);
+    opacity: 0;
+    visibility: hidden;
+    transition: .3s;
+    text-align: center;
+}
+
+.toast.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+.toast strong {
+    display: block;
+    color: var(--lavender);
+    margin-bottom: 5px;
+}
+
+.toast p {
+    font-size: 13px;
+    color: #e5e0ed;
+}
+
+/* COPY MESSAGE */
+
+.copy-message {
+    min-height: 20px;
+    font-size: 12px;
+    color: #4f3a83;
+    margin-top: 7px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wisdom-layout {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 650px) {
+    .nav-inner {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: #17151f;
+        border-bottom: 1px solid rgba(182,154,255,.3);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 5px;
+        font-size: 14px;
+    }
+
+    .nav-cta {
+        text-align: center;
+        margin-top: 8px;
+    }
+
+    .brand-name {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 75px 18px 65px;
+    }
+
+    .hero-photo {
+        height: 205px;
+    }
+
+    .trust-strip {
+        gap: 20px;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .services-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 24px;
+    }
+
+    .payment-card {
+        padding: 25px 17px;
+    }
+
+    .order-panel {
+        padding: 35px 20px;
+    }
+
+    .qr-frame img {
+        width: 215px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+    <div class="container nav-inner">
+
+        <a href="#home" class="brand">
+            <div class="brand-mark">PT</div>
+            <div class="brand-name">PSY<span>MYSTICAS</span></div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#wisdom">Inspirations</a>
+            <a href="#order">Order</a>
+            <a href="#payment">Payment</a>
+            <a href="#contact">Contact</a>
+            <a href="#order" class="nav-cta">Start an Order →</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="hero-label">✦ Your Digital Needs, Simplified ✦</div>
+
+        <h1 class="serif">
+            Welcome to <span>PSYMYSTICAS</span>
+        </h1>
+
+        <p class="hero-subtitle">
+            Professional digital assistance, creative solutions
+            and document services — handled with care, clarity and trust.
+        </p>
+
+        <img
+            class="hero-photo"
+            src="djedj-statues-5639186.jpg"
+            alt="Three peaceful stone wisdom statues"
+            fetchpriority="high"
+        >
+
+        <div class="quote-box">
+            <div class="hero-quote" id="rotatingQuote" aria-live="polite">
+                Every meaningful journey begins with one thoughtful step.
+            </div>
+        </div>
+
+        <div class="hero-actions">
+            <a href="#order" class="btn btn-primary">✧ Place an Order</a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+
+        <div class="trust-strip">
+            <div class="trust-item">
+                <strong>10+</strong>
+                Digital Services
+            </div>
+            <div class="trust-item">
+                <strong>Care</strong>
+                Detail-focused work
+            </div>
+            <div class="trust-item">
+                <strong>Trust</strong>
+                Clear communication
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section section-white" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">What We Offer</div>
+            <h2>Our Digital <span>Services</span></h2>
+            <p class="section-description">
+                Practical digital assistance for your educational,
+                professional and personal documentation needs.
+            </p>
+        </div>
+
+        <div class="services-grid">
+
+            <article class="service-card">
+                <div class="service-icon">📄</div>
+                <h3>Resume & CV Creation</h3>
+                <p>Professional resumes and CV formatting for job applications.</p>
+                <a href="https://wa.me/917058432162?text=Hello%20PSYMYSTICAS%2C%20I%20want%20Resume%20%26%20CV%20Creation%20assistance."
+                   class="btn btn-dark" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">📝</div>
+                <h3>Job Application Assistance</h3>
+                <p>Guidance with online job application processes and forms.</p>
+                <a href="https://wa.me/917058432162?text=Hello%20PSYMYSTICAS%2C%20I%20want%20Job%20Application%20assistance."
+                   class="btn btn-dark" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🏛️</div>
+                <h3>SSC, Banking & Railway Forms</h3>
+                <p>Application form assistance for SSC, banking and railway opportunities.</p>
+                <a href="https://wa.me/917058432162?text=Hello%20PSYMYSTICAS%2C%20I%20need%20SSC%2C%20Banking%20or%20Railway%20form%20assistance."
+                   class="btn btn-dark" target="_blank" rel="noopener">Enquire on WhatsApp →</a>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🎓</div>
+                <h3>Scholarship Assistance</h3>
+                <p>Help with scholarship applications and document preparation.</p>
+                <a href="https://wa.me/917058432162?text=Hello%20PSYMYSTICAS%2C%20I%20need%20Scholarship%20Ap
